@@ -1,0 +1,25 @@
+{
+  "name": "x402-eu-opendata-mcp",
+  "version": "1.1.0",
+  "description": "Official EU VIES VAT company KYB, ECB Euribor & global FX, Spain REE PVPC, MITECO fuel & BOE.",
+  "license": "MIT",
+  "type": "module",
+  "mcpName": "com.x402router/eu-opendata",
+  "bin": {
+    "x402-eu-opendata-mcp": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vance-engine/x402-eu-opendata-mcp.git"
+  },
+  "homepage": "https://x402router.com"
+}
